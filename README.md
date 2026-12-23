@@ -13,12 +13,4 @@ A menu-driven C program that records student attendance using structures and bin
     gcc -o attendance attendance.c
     ./attendance          (Windows: attendance.exe)
 
-## Screenshots
-Add your output screenshots to a `screenshots` folder and link them here.
 
-## Team members
-| Name | Register number |
-|------|-----------------|
-| [Student name 1] | [Register no.] |
-| [Student name 2] | [Register no.] |
-| [Student name 3] | [Register no.] |
